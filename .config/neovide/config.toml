@@ -1,0 +1,23 @@
+# maximized = true 
+frame = "none"
+neovim-bin = "/home/twofa/local/nvim/bin/nvim"
+maximized = true
+
+
+[font]
+size = 10.5
+# size = 21
+
+normal.family = "GohuFont uni14 Nerd Font Mono"
+edging = "alias" # KONNEICZNIEEEE
+# edging = "none"
+hinting = "full"
+# antialias = 
+
+# # not that bad
+# size = 14.8
+# normal.family = "GohuFont uni14 Nerd Font Mono"
+
+# not that bad either 
+# size = 14.2
+# normal.family = "GohuFont uni11 Nerd Font Mono"

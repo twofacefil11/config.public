@@ -1,0 +1,12 @@
+# [[mgr.prepend_keymap]]
+# on  = "<C-n>"
+# run = "shell -- dragon -x -i -T %h"
+
+[mgr]
+# prepend_keymap = [
+# 	{ on = [ "n", "l" ], run = "link", desc = "softlink yanked files" },
+# ]
+# append_keymap = [
+# 	{ on = [ "g", "b" ], run = "my-cmd2",          desc = "Single command with `g => b`" },
+# 	{ on = "c",          run = [ "cmd1", "cmd2" ], desc = "Multiple commands with `c`" }
+# ]

@@ -1,0 +1,15 @@
+[window]
+	 startup_mode = "Maximized"
+   decorations = "None"
+[terminal]
+	shell = "zellij"
+
+[font] 
+# normal = {family = "gohufont"}
+normal = {family = "GohuFont uni14 Nerd Font Mono"}
+size = 10.4
+[keyboard]
+bindings = [{ key = "V", mods = "Control",  action = "Paste" },]
+# key_bindings:
+#   - { key: V, mods: Control, action: Paste }
+

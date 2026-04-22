@@ -1,0 +1,34 @@
+[mgr]
+  ratio = [2,3,4]
+  show_hidden = true
+
+[open]
+prepend_rules = [
+	{ url = "*.pdf", use = "open" },
+	{ url = "*.mp4", use = "play" },
+	{ url = "*.mkv", use = "play" },
+ 
+	{ url = "*.html", use = [ "open", "edit" ] },
+]
+
+[opener]
+  edit = [
+    {run = 'zellij edit "$@"', block = true},
+  ]
+  play = [
+    {run = 'open $@', desc = "open.sh"},
+    # {run = "open '$@'", desc = "open.sh"},
+    # {run = "open $@; echo '$@' > log", desc = "open.sh"},
+  ]
+  open = [
+    {run = 'firefox $@', desc = "firefox open"},
+  ]
+
+# [preview]
+# image = "viuer"
+
+[plugin]
+prepend_previewers = [
+  { mime = "image/*", run = "noop" },
+  { mime = "application/pdf", run = "noop" }
+]
